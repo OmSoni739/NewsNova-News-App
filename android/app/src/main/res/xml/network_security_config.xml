@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">unherd.com</domain>
+        <domain includeSubdomains="true">tm.ibxk.com.br</domain>
+        <domain includeSubdomains="true">biztoc.com</domain>
+        <domain includeSubdomains="true">hollywoodreporter.com</domain>
+        <domain includeSubdomains="true">9to5toys.com</domain>
+        <domain includeSubdomains="true">9to5google.com</domain>
+        <domain includeSubdomains="true">deadline.com</domain>
+        <!-- Add more if needed -->
+    </domain-config>
+</network-security-config>

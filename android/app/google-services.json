@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "124314939161",
+    "project_id": "newsnova-73689",
+    "storage_bucket": "newsnova-73689.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:124314939161:android:5ae7a799d588e717c95f88",
+        "android_client_info": {
+          "package_name": "com.omsoni.first"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaSzjw7Sp7c-w7QDVnjHMJhhYfxibEdTc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
